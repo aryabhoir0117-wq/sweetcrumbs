@@ -1,0 +1,10 @@
+{
+  "description": "Explore Sweet Crumbs’ artisan bakery menu, bestsellers, story, gallery, and visit details, with easy paths to browse products and place an order enquiry.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
